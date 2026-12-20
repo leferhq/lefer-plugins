@@ -1,7 +1,7 @@
 {
   "name": "lefer",
-  "version": "0.6.0",
-  "description": "Investigate Lefer alerts and propose workspace changes for review.",
+  "version": "0.6.1",
+  "description": "Developer preview for Lefer staging. Investigate alerts and propose changes for review.",
   "author": {
     "name": "Lefer"
   }

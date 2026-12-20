@@ -7,7 +7,7 @@
     {
       "name": "lefer",
       "source": "./lefer",
-      "description": "Investigate Lefer alerts and propose workspace changes for review."
+      "description": "Developer preview for Lefer staging. Investigate alerts and propose changes for review."
     }
   ]
 }
