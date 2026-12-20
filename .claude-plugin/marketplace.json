@@ -1,0 +1,13 @@
+{
+  "name": "lefer-staging",
+  "owner": {
+    "name": "Lefer"
+  },
+  "plugins": [
+    {
+      "name": "lefer",
+      "source": "./lefer",
+      "description": "Investigate Lefer alerts and propose workspace changes for review."
+    }
+  ]
+}

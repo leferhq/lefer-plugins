@@ -1,0 +1,8 @@
+{
+  "name": "lefer",
+  "version": "0.6.0",
+  "description": "Investigate Lefer alerts and propose workspace changes for review.",
+  "author": {
+    "name": "Lefer"
+  }
+}

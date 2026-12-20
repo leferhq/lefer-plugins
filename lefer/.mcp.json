@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lefer": {
+      "type": "http",
+      "url": "https://fast-terrier-260.convex.site/mcp"
+    }
+  }
+}
