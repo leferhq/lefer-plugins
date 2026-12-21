@@ -10,7 +10,7 @@ You need a Lefer staging account. The plugin connects to [Lefer staging](https:/
 Run in a terminal with the Codex CLI installed.
 
 ```sh
-codex plugin marketplace add https://github.com/leferhq/plugins.git
+codex plugin marketplace add https://github.com/leferhq/lefer-plugins.git
 codex plugin add lefer@lefer-staging
 codex mcp login lefer_staging_git
 ```
@@ -22,7 +22,7 @@ In a new chat select **@Lefer** and ask “Do I have any notifications?”
 Run in a terminal with Claude Code installed.
 
 ```sh
-claude plugin marketplace add https://github.com/leferhq/plugins.git
+claude plugin marketplace add https://github.com/leferhq/lefer-plugins.git
 claude plugin install lefer@lefer-staging
 ```
 
